@@ -1,4 +1,4 @@
-/* Valley Guides — simple, light, mobile-friendly styles. No images, no frameworks. */
+/* Valley Guides — simple, light, mobile-friendly styles. */
 * { box-sizing: border-box; }
 
 body {
@@ -91,6 +91,39 @@ article h3 { font-size: 1.05rem; margin-top: 1.25rem; }
   border-left-color: #b45309;
 }
 .callout p { margin: 0.25rem 0; }
+
+.quick-answer {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  padding: 0.75rem 1rem;
+  margin: 1.25rem 0;
+  border-radius: 0 6px 6px 0;
+}
+.quick-answer p { margin: 0.25rem 0; }
+.quick-answer strong { color: #1e3a5f; }
+
+figure.article-img { margin: 1.25rem 0; }
+figure.article-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+figure.article-img figcaption {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.4rem;
+}
+
+.related {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 1.5rem 0;
+}
+.related p { margin: 0.25rem 0; }
+.related ul { margin: 0.4rem 0; }
 
 table {
   width: 100%;
