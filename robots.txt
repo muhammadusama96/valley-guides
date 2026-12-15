@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://muhammadusama96.github.io/valley-guides/sitemap.xml
