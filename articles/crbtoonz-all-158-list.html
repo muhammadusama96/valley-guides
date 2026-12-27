@@ -16,10 +16,8 @@
 <noscript><p><a href="ALL-158-LIST.md">All 158 list (markdown)</a></p></noscript>
 </main>
 <script>
-fetch('ALL-158-LIST.md').then(function(r){return r.text()}).then(function(t){
-var esc=t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-esc=esc.replace(/(https?:\/\/[^\s)]+)/g,'<a href="$1">$1</a>');
-document.getElementById('list').innerHTML=esc;
+fetch('ALL-158-LIST.md?v=public2',{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
+document.getElementById('list').textContent=t;
 }).catch(function(){document.getElementById('list').textContent='List unavailable - see ALL-158-LIST.md';});
 </script>
 </body>
